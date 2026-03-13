@@ -1,0 +1,19 @@
+{
+  "devDependencies": {
+    "@rspress/core": "https://pkg.pr.new/@rspress/core@5cc6eae",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "name": "rspress-yarn",
+  "packageManager": "yarn@4.12.0",
+  "scripts": {
+    "build": "rspress build",
+    "dev": "rspress dev",
+    "preview": "rspress preview"
+  },
+  "type": "module"
+}
